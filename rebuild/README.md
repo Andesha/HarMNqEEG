@@ -22,6 +22,7 @@ published yet; see [step 5](#5-publish).
 | `Dockerfile` | Layers the new binary onto the 2022 image |
 | `golden/` | Golden test set tooling (uv project). Its data folders are not in git |
 | `handoff/` | The investigation handoff that started this work, plus its supporting files |
+| `harmnqeeg-rebuild-and-golden-set-2026-12-03.jsonl` | Redacted Claude Code session trace of the work that produced this folder, also on [Hugging Face](https://huggingface.co/datasets/Andesha/public-share) |
 
 ## 1. Prerequisites
 
