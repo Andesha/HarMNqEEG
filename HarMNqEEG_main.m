@@ -196,8 +196,8 @@ catch
 end
 
 
-% ADD PATH Commented for compiled version
-addpath(genpath(pwd));
+% Only when run from source: in a compiled app this would put the MATLAB Runtime cache on the path
+if ~isdeployed, addpath(genpath(pwd)); end
 
 
 

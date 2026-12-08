@@ -12,8 +12,8 @@ flags=(--log --riemlogm --batch_correction DEDAAS-NewYork_1970s --FFT_coefs --Me
 run() {  # <name> <extra HarMNqEEG.sh args...>
     local name=$1; shift
     mkdir -p "$out/$name"
-    # -w /out: the binary runs addpath(genpath(pwd)); from / that would pull the
-    # MCR cache (encrypted .m files) onto the path and break every function call.
+    # -w /out: images built before the addpath fix in HarMNqEEG_main.m (1.0.0 and the
+    # 2022-based 1.1.0 builds) break when started from / with the runtime cache there.
     docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -w /out \
         -v "$inputs:/data:ro" -v "$out/$name:/out" "$image" \
         HarMNqEEG.sh --generate_cross_spectra "$@" "${flags[@]}" --outputFolder_path /out \
