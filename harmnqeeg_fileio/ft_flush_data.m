@@ -38,7 +38,7 @@ switch dataformat
     [host, port] = filetype_check_uri(filename);
     buffer('flush_dat', [], host, port);
 
-%   case 'fcdc_mysql'  %% Commented by tperezdevelopment
+%   case 'fcdc_mysql'  %% Commented for HarMNqEEG
 %     % open the database
 %     [user, password, server, port] = filetype_check_uri(filename);
 %     if ~isempty(port)

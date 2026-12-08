@@ -1,6 +1,7 @@
 function [veclogS ] = HarMNqEEG_gaussianize_DPs_predict(data_struct,refM,typeLog,steps)
 %     Original code Author: Ying Wang, Min Li
-%     Cbrain Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>
+%     Original Cbrain Tool Author: Eng. Tania Perez Ramirez
+%     Maintainer: Tyler Collins (https://github.com/Andesha)
 %     Copyright(c): 2020-2022 Ying Wang, yingwangrigel@gmail.com, Min Li, minli.231314@gmail.com
 %     Joint China-Cuba LAB, UESTC, CNEURO
 

@@ -8,7 +8,7 @@ binary (see [`handoff/HANDOFF.md`](handoff/HANDOFF.md)) and then verified. The p
 below reproduces the 2022 build: the binary packs exactly the same 549 files, and its
 outputs on the golden test set are bit-identical to `1.0.0`.
 
-**Status (2026-12-03):** `master` (`ff00bf9`) builds and verifies. Compared to `1.0.0`
+**Status (2026-12-03):** `main` (`ff00bf9`) builds and verifies. Compared to `1.0.0`
 it adds two upstream fixes: `18e875b` (BIDS subjects with `ses-*` folders no longer
 crash) and `9cae360` (numeric `age` column accepted in the metadata file). Nothing is
 published yet; see [step 5](#5-publish).
@@ -39,13 +39,13 @@ published yet; see [step 5](#5-publish).
 ```bash
 git clone git@github.com:Andesha/HarMNqEEG.git && cd HarMNqEEG
 git lfs install && git lfs pull      # norm data: ~1.1 GB, stored in Git LFS
-docker pull tperezdevelopment90/harmnqeeg:1.0.0
+docker pull tk11br/harmnqeeg:1.0.0
 ```
 
 ## 3. Build
 
 ```bash
-rebuild/build.sh master harmnqeeg:1.0.1
+rebuild/build.sh main harmnqeeg:1.0.1
 ```
 
 Takes about 2 minutes. It stops at the first failed check. Each step, and why:
@@ -105,7 +105,7 @@ few digits.
 
 ```bash
 uv run make_inputs.py /path/to/Face13 inputs                       # needs the Face13 dataset
-./run_tool.sh tperezdevelopment90/harmnqeeg:1.0.0 expected         # outputs of the published image
+./run_tool.sh tk11br/harmnqeeg:1.0.0 expected         # outputs of the published image
 ```
 
 Input recipe, from `make_inputs.py`: for each subject P01–P10, run `IC_trn_PXX_F_1.bdf`;

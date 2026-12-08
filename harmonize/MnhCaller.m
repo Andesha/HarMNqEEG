@@ -6,7 +6,7 @@ function mnhs=MnhCaller(mnhs)
  %     Joint China-Cuba LAB, UESTC
  
 
-% dbstop if error Commented by tperezdevelopment for compiled version
+% dbstop if error Commented for HarMNqEEG compiled version
 %% record
 [~,filename]=fileparts(mnhs.path_table);
 filename=[mnhs.path_out,filesep,filename,'_',mnhs.tag];
@@ -23,7 +23,7 @@ if ~isempty(mnhs.reRefBatch)
     mnhs.Ttest=asnarray2table(mnhs.Ttest,{'orignalBatch',setdiff(unique(mnhs.Ttest.orignalBatch),{''})},mnhs.batch,mnhs.reRefBatch(:,1));
 end
 
-%% save result modified by tperezdevelopment
+%% save result modified for HarMNqEEG
 writetable(mnhs.Ttest,[filename,'.csv']); %%save in csv file
 % Predict_zscore_table=mnhs.Ttest;
 % save([filename,'.mat'], 'Predict_zscore_table');

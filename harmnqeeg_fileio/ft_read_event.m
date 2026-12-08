@@ -1290,7 +1290,7 @@ switch eventformat
     % this code is moved to a separate file
     event = read_serial_event(filename);
     
-%   case 'fcdc_mysql' %% Commented by tperezdevelopment
+%   case 'fcdc_mysql' %% Commented for HarMNqEEG
 %     % check that the required low-level toolbox is available
 %     ft_hastoolbox('mysql', 1);
 %     % read from a MySQL server listening somewhere else on the network

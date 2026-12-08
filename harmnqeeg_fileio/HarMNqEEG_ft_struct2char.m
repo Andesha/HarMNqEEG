@@ -1,6 +1,6 @@
 function [x] = HarMNqEEG_ft_struct2char(x, maxdepth)
 % From FieldTrip, Module Fileio. Url: https://www.fieldtriptoolbox.org/
-% Modified Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>.
+% Modified Tool Author: Eng. Tania Perez Ramirez.
 % Cuban Center for Neurosciences
 % Release notes: this will delete the fieldtrip dependecies and reduce
 % code

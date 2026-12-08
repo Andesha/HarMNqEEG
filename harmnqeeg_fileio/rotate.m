@@ -93,7 +93,7 @@ H = [
                0,               0,               0,               1
 ];
 
-% if 0  %% Commented by tperezdevelopment
+% if 0  %% Commented for HarMNqEEG
 % %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % % The following code can be used to construct the combined rotation matrix
 % % for either xyz or zyx ordering (using the MATLAB symbolic math toolbox)

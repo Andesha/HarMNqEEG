@@ -1,4 +1,4 @@
-function funcsym = complexfun_method_separate_nocalcmusigma_z_by_tperezdevelopment(y,mu,eps)
+function funcsym = complexfun_method_separate_nocalcmusigma_z(y,mu,eps)
 %% This function replaces the call to complexfun matlab function for the
 %% compile simbolic toolbox problems. This is a automatic function generate by the following function. The other code is in complexfun:
 %%  func=@(y,mu,eps) y-mu-eps;

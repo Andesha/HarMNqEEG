@@ -2,7 +2,8 @@
 
 Usage: python3 -I check_build.py <build_dir>
 
-Passes when the binary packs exactly the files in handoff/2022-build-files.txt
+Passes when the binary packs exactly the files in build-files.txt (the 2022 list in
+handoff/2022-build-files.txt, with the three utility/ renames from 1.1.0)
 and requiredMCRProducts.txt names only the core runtime (35000 35010), i.e. no
 toolbox leaked in. Exits 1 otherwise.
 """
@@ -11,7 +12,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-EXPECTED_FILES = Path(__file__).parent / "handoff" / "2022-build-files.txt"
+EXPECTED_FILES = Path(__file__).parent / "build-files.txt"
 EXPECTED_PRODUCTS = ["35000", "35010"]
 
 

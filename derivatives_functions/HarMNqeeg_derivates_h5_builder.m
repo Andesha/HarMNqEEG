@@ -1,6 +1,7 @@
 function [] = HarMNqeeg_derivates_h5_builder(h5_file_full_path,dsetname,data,DsetAttr,dtype, overw, prec, perc_compres)
 %     Original code Author: Sc.D. Jorge F. Bosch-Bayard. Montreal Neurological Institute
-%     Modified Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>. Cuban Center for Neurosciences
+%     Modified Tool Author: Eng. Tania Perez Ramirez. Cuban Center for Neurosciences
+%     Maintainer: Tyler Collins (https://github.com/Andesha)
 %     Copyright(c): 2022 Jorge F. Bosch-Bayard <oldgandalf@gmail.com>
 
 if ~exist('overw', 'var'), overw = true; end
@@ -91,7 +92,7 @@ if strcmpi(dtype,'Complex_Matrix')
     h5writeatt(h5_file_full_path,dsetname,'Storage', 'The first and second component of the last dimension are correspondingly the real and the imaginary parts of the matrix');
 end
 if strcmpi(dtype,'Hermitian')
-    h5writeatt(h5_file_full_path,dsetname,'Storage', 'Optimized according the specification in https://github.com/tperezdevelopment/HarMNqEEG#harmnqeeg-output-description');
+    h5writeatt(h5_file_full_path,dsetname,'Storage', 'Optimized according the specification in https://github.com/Andesha/HarMNqEEG#harmnqeeg-output-description');
 end
 
 end

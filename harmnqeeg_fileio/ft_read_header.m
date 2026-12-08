@@ -1443,7 +1443,7 @@ switch headerformat
     % this is multiplexed data in a *.bin file, accompanied by a MATLAB file containing the header
     load(headerfile, 'hdr');
     
-%   case 'fcdc_mysql'  %% Commented by tperezdevelopment
+%   case 'fcdc_mysql'  %% Commented for HarMNqEEG
 %     % check that the required low-level toolbox is available
 %     ft_hastoolbox('mysql', 1);
 %     % read from a MySQL server listening somewhere else on the network

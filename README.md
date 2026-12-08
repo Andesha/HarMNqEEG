@@ -5,7 +5,8 @@
     Original code Author: Ying Wang, Min Li
     Project leader:       Pedro Antonio Valdes-Sosa 
     Researchers:          Jorge F. Bosch-Bayard, Lidice Galan Garcia  
-    Cbrain Tool Author:   Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>
+    Original Cbrain Tool Author: Eng. Tania Perez Ramirez
+    Maintainer:           Tyler Collins (https://github.com/Andesha)
     Copyright(c):         2022 Ying Wang, yingwangrigel@gmail.com,
                           Min Li, minli.231314@gmail.com
     Joint China-Cuba LAB, UESTC, CNEURO (Cuban Center for Neurosciences)
@@ -52,7 +53,7 @@ The toolbox also contains the definition of the Harmonized qEEG derivatives for 
 <p>This is the matlab code to develop the Cbrain plugin. That's why it doesn't  have a graphical interface. In example_data folder you have an example script.</p>
 <ol dir="auto">
 <li><a target="_blank" href="https://github.com/tperezdevelopment/cbrain_plugins/blob/main/boutiques_descriptors/HarMNqEEG.json">HarMNqEEG.json</a></li>
-<li><a  target="_blank "href="https://hub.docker.com/repository/docker/tperezdevelopment90/harmnqeeg">HarMNqEEG docker image</a></li>
+<li><a  target="_blank "href="https://hub.docker.com/r/tk11br/harmnqeeg">HarMNqEEG docker image</a></li>
 </ol>
 
 

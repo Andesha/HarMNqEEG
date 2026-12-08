@@ -1,6 +1,7 @@
 function [MatS] = decompress_symmetric(MVecS, nr)
 %     Original code Author: Sc.D. Jorge F. Bosch-Bayard. Montreal Neurological Institute
-%     Modified Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>. Cuban Center for Neurosciences
+%     Modified Tool Author: Eng. Tania Perez Ramirez. Cuban Center for Neurosciences
+%     Maintainer: Tyler Collins (https://github.com/Andesha)
 %     Copyright(c): 2022 Jorge F. Bosch-Bayard <oldgandalf@gmail.com>
 
 

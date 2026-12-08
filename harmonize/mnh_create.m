@@ -36,7 +36,7 @@ else
     resp=get_spec_hearder('diag',mnhs.respType{1});
 end
 %% assign all necessary information
-inform={'name','country','device','study','disease'}; %% deleted sex colunm by tperezdevelopment
+inform={'name','country','device','study','disease'}; %% deleted sex colunm for HarMNqEEG
 factor={'freq','age'};
 
 

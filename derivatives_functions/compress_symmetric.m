@@ -1,6 +1,7 @@
 function [MVecS] = compress_symmetric(mat_S)
 %     Original code Author: Ying Wang, Min Li
-%     Modified Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>. Cuban Center for Neurosciences
+%     Modified Tool Author: Eng. Tania Perez Ramirez. Cuban Center for Neurosciences
+%     Maintainer: Tyler Collins (https://github.com/Andesha)
 %     Copyright(c): 2022 Jorge F. Bosch-Bayard <oldgandalf@gmail.com>
 
 [nr, nc, nf] = size(mat_S);

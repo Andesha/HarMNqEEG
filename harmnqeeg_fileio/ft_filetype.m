@@ -96,7 +96,7 @@ function [type] = ft_filetype(filename, desired, varargin)
 % these are for remembering the type on subsequent calls with the same input arguments
 
 
-%% Modified by tperezdevelopment
+%% Modified for HarMNqEEG
 % persistent previous_argin previous_argout previous_pwd
 previous_argin=[];
 previous_argout=[];

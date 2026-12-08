@@ -1,5 +1,5 @@
 function json = ft_read_json(filename)
-%% Changed by tperezdevelopment
+%% Changed for HarMNqEEG
 % FT_READ_JSON reads information from a JSON file and represents it as a MATLAB structure
 %
 % Use as
@@ -30,7 +30,7 @@ function json = ft_read_json(filename)
 fprintf('reading ''%s''\n', filename);
 
 % Only check whether they are already present on the path
-%% Modified by tperezdevelopment
+%% Modified for HarMNqEEG
 % hasspm12up = ft_hastoolbox('SPM12UP');
 % hasjsonlab = ft_hastoolbox('jsonlab');
 

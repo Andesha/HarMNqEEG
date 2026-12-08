@@ -175,7 +175,7 @@ for i=1:length(unit)
   eval(sprintf('Y%s  = %s;', unit{i}, unit{i}));
 end
 
-%% Changed by tperezdevelopment
+%% Changed for HarMNqEEG
 % eval(sprintf('oldunit = %s;', old));
 % eval(sprintf('newunit = %s;', new));
 % if ~isequal(oldunit, newunit)

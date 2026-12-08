@@ -53,8 +53,8 @@ for ibf=1:opt.maxibf
     end
 end
 %% check tregs
-%% modified check_tregs function by tperezdevelopment
-check_tregs_modified_by_tperezdevelopment(T,tregs);
+%% compiler-safe check_tregs (utility/check_tregs_mcc.m)
+check_tregs_mcc(T,tregs);
 
 
 

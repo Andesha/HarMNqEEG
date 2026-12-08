@@ -1,7 +1,7 @@
-function check_tregs_modified_by_tperezdevelopment(T,tregs)
+function check_tregs_mcc(T,tregs)
  %%
  %     Author: Ying Wang, Min Li
- %     Modified for cbrain HarMNqEEG tool: tperezdevelopment. 
+ %     Modified for cbrain HarMNqEEG tool: Eng. Tania Perez Ramirez. 
  %     Modification notes: Was replaced the call to complexfun matlab
  %     function for the compile simbolic toolbox problems.
  %     Create Time: 2021
@@ -18,14 +18,14 @@ for i=1:num_level
             T.(tregs{i}.opt.resp_mu{1}),...
             T.(tregs{i}.opt.resp_musigma{1}),...
             T.(tregs{i}.opt.resp_z{1})};        
-        er=complexfun_method_separate_calc_musigma_z_by_tperezdevelopment(item{:});
+        er=complexfun_method_separate_calc_musigma_z(item{:});
         er=(real(er)).^2+(imag(er)).^2;
         ispass = ispass&&~any(er(:)>1e-6);
     else        
         item={T.(tregs{i}.resp{1}),...
             T.(tregs{i}.opt.resp_mu{1}),...
             T.(tregs{i}.opt.resp_eps{1})};
-        er=complexfun_method_separate_nocalcmusigma_z_by_tperezdevelopment(item{:});
+        er=complexfun_method_separate_nocalcmusigma_z(item{:});
         er=(real(er)).^2+(imag(er)).^2;
         ispass = ispass && ~any(er(:)>1e-6);
     end

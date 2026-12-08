@@ -1,7 +1,8 @@
 function [DPs_table, num_subj]=gaussianize_DPs_predict(DataInfo,refM,typeLog,steps,dataFilter,batch)
 
 %     Original code Author: Ying Wang, Min Li
-%     Cbrain Tool Author: Eng. Tania Perez Ramirez <tperezdevelopment@gmail.com>
+%     Original Cbrain Tool Author: Eng. Tania Perez Ramirez
+%     Maintainer: Tyler Collins (https://github.com/Andesha)
 %     Copyright(c): 2020-2022 Ying Wang, yingwangrigel@gmail.com, Min Li, minli.231314@gmail.com
 %     Joint China-Cuba LAB, UESTC, CNEURO
 

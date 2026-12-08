@@ -22,7 +22,7 @@ end
 % this part depends on the assumption that the list of positions is describing a full 3D volume in
 % an ordered way which allows for the extraction of a transformation matrix, i.e. slice by slice
 npos = size(pos, 1);
-dpos = HarMNqEEG_stats_zscore(abs(diff(pos, [], 1))); %% Changed by tperezdevelopment from zscore(problem stats toolbox with mcc)
+dpos = HarMNqEEG_stats_zscore(abs(diff(pos, [], 1))); %% Changed for HarMNqEEG from zscore(problem stats toolbox with mcc)
 
 dim        = nan(1, 3);
 [tmp, ind] = max(dpos, [], 2);

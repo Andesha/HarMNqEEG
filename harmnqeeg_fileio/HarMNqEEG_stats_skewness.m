@@ -45,9 +45,9 @@ end
 % Center X, compute its third and second moments, and compute the
 % uncorrected skewness.
 % x0 = x - repmat(nanmean(x,dim), t);
-x0 = x - mean(x,dim, 'omitnan'); %% Changed by tperezdevelopment from nanmean
-s2 = mean(x0.^2,dim, 'omitnan'); % this is the biased variance estimator; %% Changed by tperezdevelopment from nanmean
-m3 = mean(x0.^3,dim, 'omitnan'); %% Changed by tperezdevelopment from nanmean
+x0 = x - mean(x,dim, 'omitnan'); %% Changed for HarMNqEEG from nanmean
+s2 = mean(x0.^2,dim, 'omitnan'); % this is the biased variance estimator; %% Changed for HarMNqEEG from nanmean
+m3 = mean(x0.^3,dim, 'omitnan'); %% Changed for HarMNqEEG from nanmean
 s = m3 ./ s2.^(1.5);
 % Bias correct the skewness.
 if flag == 0

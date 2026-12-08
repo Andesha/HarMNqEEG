@@ -24,7 +24,7 @@ mnhs.tag='zscore';
 
 if isempty(reRefBatch)
     mnhs.reRefBatch={};    
-    %%global options by tperezdevelopment, note: this will for the existing
+    %%global options for HarMNqEEG, note: this will for the existing
     %%.mat file with the norm
     mnhs.level=mnhs.level(1);
     mnhs.tregs=mnhs.tregs(1);

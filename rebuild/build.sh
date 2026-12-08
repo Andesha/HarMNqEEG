@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Compile HarMNqEEG from a git ref and package it as a container image.
 # Usage: rebuild/build.sh <git-ref> <image-tag>
-#   rebuild/build.sh master harmnqeeg:1.0.1
+#   rebuild/build.sh main harmnqeeg:1.0.1
 # Needs: MATLAB R2021b + MATLAB Compiler on PATH, git-lfs, docker, python3.
 # Leaves the staged source and binary in rebuild/work/<ref>/ (gitignored).
 set -euo pipefail
