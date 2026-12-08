@@ -159,10 +159,9 @@ Not done yet.
 - **Docker Hub repository:** `tk11br/harmnqeeg`. `tperezdevelopment90/harmnqeeg`
   belongs to the original author.
 - **Tag:** `1.1.0`. Never overwrite `1.0.0`.
-- **CBRAIN descriptor (still open).** In
-  [`cbrain_plugins/boutiques_descriptors/HarMNqEEG.json`](https://github.com/tperezdevelopment/cbrain_plugins/blob/main/boutiques_descriptors/HarMNqEEG.json),
-  update `tool-version` and `container-image.image`. Only the author or the CBRAIN
-  admins can change it.
+- **CBRAIN descriptor:** [Andesha/harmnqeeg-cbrain](https://github.com/Andesha/harmnqeeg-cbrain),
+  already set to `1.1.0` and `tk11br/harmnqeeg:1.1.0`. CBRAIN still runs the original
+  author's descriptor until the admins install this package instead.
 
 ```bash
 docker tag harmnqeeg:1.1.0 tk11br/harmnqeeg:1.1.0

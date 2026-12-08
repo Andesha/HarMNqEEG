@@ -52,7 +52,7 @@ The toolbox also contains the definition of the Harmonized qEEG derivatives for 
 <h4>Note important</h4>
 <p>This is the matlab code to develop the Cbrain plugin. That's why it doesn't  have a graphical interface. In example_data folder you have an example script.</p>
 <ol dir="auto">
-<li><a target="_blank" href="https://github.com/tperezdevelopment/cbrain_plugins/blob/main/boutiques_descriptors/HarMNqEEG.json">HarMNqEEG.json</a></li>
+<li><a target="_blank" href="https://github.com/Andesha/harmnqeeg-cbrain/blob/main/boutiques_descriptors/HarMNqEEG.json">HarMNqEEG.json</a></li>
 <li><a  target="_blank "href="https://hub.docker.com/r/tk11br/harmnqeeg">HarMNqEEG docker image</a></li>
 </ol>
 
