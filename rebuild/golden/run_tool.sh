@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Run a HarMNqEEG image over the golden inputs, both input paths.
 # Usage: ./run_tool.sh <image> <output_dir>
-#   ./run_tool.sh tk11br/harmnqeeg:1.0.0 expected
+#   ./run_tool.sh harmnqeeg:1.1.0 expected
 set -euo pipefail
 
 image=$1
