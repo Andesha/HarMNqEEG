@@ -1,5 +1,6 @@
 inputs/
 expected/
+expected-*/
 .venv/
 __pycache__/
 .pytest_cache/
