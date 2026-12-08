@@ -31,7 +31,26 @@ The toolbox also contains the definition of the Harmonized qEEG derivatives for 
 </p>
 
 
-<h2 dir="auto">HarMNqEEG Toolbox Installation and Requirements</h2>
+<h2 dir="auto">Running on CBRAIN or with Docker</h2>
+<p>HarMNqEEG runs on <a href="https://github.com/aces/cbrain" target="_blank">CBRAIN</a> as a compiled container, so you don't need a MATLAB licence to use it there. The tool has no graphical interface: it takes its inputs as command-line flags.</p>
+<ul>
+<li><strong>CBRAIN plugin:</strong> <a href="https://github.com/Andesha/harmnqeeg-cbrain" target="_blank">Andesha/harmnqeeg-cbrain</a> holds the Boutiques descriptor CBRAIN uses to run the tool.</li>
+<li><strong>Container image:</strong> <a href="https://hub.docker.com/r/tk11br/harmnqeeg" target="_blank">tk11br/harmnqeeg</a> on Docker Hub.</li>
+<li><strong>Building the image:</strong> see <a href="rebuild/README.md">rebuild/README.md</a>.</li>
+</ul>
+<p>To run the container yourself, mount your data and an output folder:</p>
+
+```bash
+docker run --rm -v /path/to/data:/data:ro -v /path/to/output:/out tk11br/harmnqeeg:1.1.0 \
+  HarMNqEEG.sh --generate_cross_spectra --raw_data_path /data/bids \
+  --subjects_metadata /data/metadata.tsv --log --riemlogm \
+  --batch_correction DEDAAS-NewYork_1970s --outputFolder_path /out
+```
+
+<p>The flags match the parameters described under <a href="#input-parameters">Input Parameters</a>.</p>
+
+
+<h2 dir="auto">MATLAB Installation and Requirements</h2>
 <ol dir="auto">
 <li>Matlab version: 2021b</li>
 <li> Clone the repository or download the .zip folder. </li>
@@ -47,15 +66,6 @@ The toolbox also contains the definition of the Harmonized qEEG derivatives for 
   <li>Subfolder: without_the_cross_spectra_generated. This folder will be the raw_data_path parameter. This folder contains 2 subjects by folder for testing the tool. In each subject folder there is a .mat file with the <strong>cross spectra input data</strong>. The generate_cross_spectra parameter must be 1. </li>
   <li>Subfolder: raw_data. This folder contain different formats: BIDS, .set, .plg, .txt. For run this data, you must select as subjects_metadata parameter the file <strong>raw_data_table.tsv</strong> or <strong>raw_data_table.mat</strong>.</li>
 </ul>
-
-<h2>HarMNqEEG Cbrain Plugin and Docker Image</h2>
-<h4>Note important</h4>
-<p>This is the matlab code to develop the Cbrain plugin. That's why it doesn't  have a graphical interface. In example_data folder you have an example script.</p>
-<ol dir="auto">
-<li><a target="_blank" href="https://github.com/Andesha/harmnqeeg-cbrain/blob/main/boutiques_descriptors/HarMNqEEG.json">HarMNqEEG.json</a></li>
-<li><a  target="_blank "href="https://hub.docker.com/r/tk11br/harmnqeeg">HarMNqEEG docker image</a></li>
-</ol>
-
 
 <h2 dir="auto">Input Parameters:</h2>
 <h4>Note important</h4>
